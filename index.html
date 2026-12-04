@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova Store</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <header class="bg-white border-b">
+        <nav class="max-w-6xl mx-auto px-5 py-3 flex justify-between items-center">
+
+            <div class="flex items-center gap-2">
+                <div class="bg-indigo-600 text-white w-8 h-8 rounded-lg flex items-center justify-center font-bold">
+                    N
+                </div>
+
+                <h1 class="font-bold text-lg">
+                    Nova <span class="text-indigo-600">Store</span>
+                </h1>
+            </div>
+
+            <div class="hidden md:flex gap-6 text-sm text-gray-600">
+                <a href="#" class="text-indigo-600">Home</a>
+                <a href="#products">Products</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <span>🛒</span>
+
+                <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm">
+                    Sign in
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Products Section -->
+    <main id="products" class="max-w-6xl mx-auto px-5 py-12">
+
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-5">
+
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900">
+                    Featured Products
+                </h2>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Handpicked items our customers love this week.
+                </p>
+            </div>
+
+            <div id="categories" class="flex flex-wrap gap-2 text-sm">
+
+                <button class="bg-indigo-600 text-white px-4 py-2 rounded-full">
+                    All
+                </button>
+
+                <button class="bg-white border px-4 py-2 rounded-full">
+                    Audio
+                </button>
+
+                <button class="bg-white border px-4 py-2 rounded-full">
+                    Wearables
+                </button>
+
+                <button class="bg-white border px-4 py-2 rounded-full">
+                    Accessories
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Products -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <!-- Product 1 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-indigo-100 h-28 rounded-lg flex justify-center items-center text-6xl relative">
+                    
+                    <span class="absolute top-2 left-2 bg-rose-500 text-white text-xs px-2 py-1 rounded-full">
+                        -20%
+                    </span>
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">AUDIO</p>
+                <h3 class="font-medium text-sm mt-1">Wireless Headphones</h3>
+                
+                <p class="font-bold mt-2">$79 <del class="text-gray-400 text-xs">$99</del></p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-rose-100 h-28 rounded-lg flex justify-center items-center text-6xl relative">
+                    
+                    <span class="absolute top-2 left-2 bg-emerald-500 text-white text-xs px-2 py-1 rounded-full">
+                        New
+                    </span>
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">WEARABLES</p>
+                <h3 class="font-medium text-sm mt-1">Smart Watch</h3>
+                <p class="font-bold mt-2">$149</p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-amber-100 h-28 rounded-lg flex justify-center items-center text-6xl">
+                    
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">FASHION</p>
+                <h3 class="font-medium text-sm mt-1">Running Sneakers</h3>
+                
+                <p class="font-bold mt-2">$89</p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-emerald-100 h-28 rounded-lg flex justify-center items-center text-6xl relative">
+                    
+                    <span class="absolute top-2 left-2 bg-rose-500 text-white text-xs px-2 py-1 rounded-full">
+                        -20%
+                    </span>
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">ACCESSORIES</p>
+                <h3 class="font-medium text-sm mt-1">Travel Backpack</h3>
+                
+                <p class="font-bold mt-2">$59 <del class="text-gray-400 text-xs">$74</del></p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-sky-100 h-28 rounded-lg flex justify-center items-center text-6xl">
+                    
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">ELECTRONICS</p>
+                <h3 class="font-medium text-sm mt-1">Instant Camera</h3>
+                
+                <p class="font-bold mt-2">$119</p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-purple-100 h-28 rounded-lg flex justify-center items-center text-6xl relative">
+                    
+                    <span class="absolute top-2 left-2 bg-emerald-500 text-white text-xs px-2 py-1 rounded-full">
+                        New
+                    </span>
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">ACCESSORIES</p>
+                <h3 class="font-medium text-sm mt-1">Classic Sunglasses</h3>
+                <p class="font-bold mt-2">$39</p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 7 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-orange-100 h-28 rounded-lg flex justify-center items-center text-6xl">
+                    
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">HOME</p>
+                <h3 class="font-medium text-sm mt-1">Ceramic Mug</h3>
+                <p class="font-bold mt-2">$15</p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <!-- Product 8 -->
+            <div class="bg-white p-3 rounded-xl border shadow-sm">
+                <div class="bg-teal-100 h-28 rounded-lg flex justify-center items-center text-6xl">
+                   
+                </div>
+
+                <p class="text-xs text-gray-400 mt-3">OFFICE</p>
+                <h3 class="font-medium text-sm mt-1">Laptop Stand</h3>
+               
+                <p class="font-bold mt-2">$45 <del class="text-gray-400 text-xs">$55</del></p>
+
+                <button class="bg-slate-900 text-white w-full py-2 rounded-lg text-sm mt-3">
+                    Add to cart
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-slate-900 text-gray-300 mt-5">
+
+        <div class="max-w-6xl mx-auto px-5 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <div id="about">
+                <h2 class="text-xl font-bold text-white">
+                    <span class="text-indigo-400">N</span> Nova Store
+                </h2>
+
+                <p class="text-sm text-gray-400 mt-4 leading-6">
+                    Quality products at fair prices, delivered fast to your door.
+                </p>
+            </div>
+
+
+            <div>
+                <h3 class="font-semibold text-white mb-4">Shop</h3>
+
+                <p class="text-sm mb-2">New Arrivals</p>
+                <p class="text-sm mb-2">Best Sellers</p>
+                <p class="text-sm mb-2">Sale</p>
+                <p class="text-sm">Gift Cards</p>
+            </div>
+
+
+            <div>
+                <h3 class="font-semibold text-white mb-4">Company</h3>
+
+                <p class="text-sm mb-2">About Us</p>
+                <p class="text-sm mb-2">Careers</p>
+                <p class="text-sm mb-2">Contact</p>
+                <p class="text-sm">FAQ</p>
+            </div>
+
+
+            <div>
+                <h3 class="font-semibold text-white mb-4">Newsletter</h3>
+
+                <p class="text-sm text-gray-400 mb-4">
+                    Get 10% off your first order and hear about new drops.
+                </p>
+
+                <div class="flex gap-2">
+                    <input
+                        type="email"
+                        placeholder="Your email"
+                        class="bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 w-full text-sm"
+                    >
+
+                    <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="max-w-6xl mx-auto px-5 border-t border-slate-800 py-6 flex flex-col sm:flex-row justify-between gap-4">
+
+            <p class="text-xs text-gray-400">
+                © 2026 Nova Store. All rights reserved.
+            </p>
+
+            <div class="flex gap-4 text-sm">
+                <span>f</span>
+                <span>in</span>
+                <span>X</span>
+                <span>ig</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
